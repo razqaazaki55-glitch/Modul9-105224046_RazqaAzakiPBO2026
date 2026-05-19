@@ -1,23 +1,17 @@
 public class Ruangan {
-    private String nomorRuangan;
-    private int kapasitas;
-
-    public Ruangan(String nomorRuangan, int kapasitas) {
-        this.nomorRuangan = nomorRuangan;
-        this.kapasitas = kapasitas;
+    private String nomorRegistrasi;
+    private int kapasitasMaksimal;
+    //Constructor untuk inisialisasi nomor registrasi dan kapasitas maksimal ruangan
+    public Ruangan(String nomorRegistrasi, int kapasitasMaksimal) {
+        this.nomorRegistrasi = nomorRegistrasi;
+        this.kapasitasMaksimal = kapasitasMaksimal;
     }
+    //Getter untuk nomor registrasi dan kapasitas maksimal ruangan
+    public String getNomorRegistrasi() { return nomorRegistrasi; }
+    public int getKapasitasMaksimal()  { return kapasitasMaksimal; }
 
-    public String getNomorRuangan() {
-        return nomorRuangan;
-    }
-
-    public int getKapasitas() {
-        return kapasitas;
-    }
-
-    public void tampilkanInfo() {
-        System.out.println("Nomor Ruangan : " + nomorRuangan);
-        System.out.println("Kapasitas     : " + kapasitas + " pasien");
-        System.out.println();
+    @Override
+    public String toString() {
+        return "Ruangan " + nomorRegistrasi + " dengan kapasitas " + kapasitasMaksimal;
     }
 }
